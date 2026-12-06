@@ -1,1 +1,8 @@
+* {
+  padding: 0;
+  margin: 0;
+}
 
+.container {
+  background: linear-gradient(right, red, blue);
+}
